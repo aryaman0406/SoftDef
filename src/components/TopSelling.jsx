@@ -16,7 +16,6 @@ export default function TopSelling({ plants = [] }) {
               desc={item.desc}
               price={item.price}
               image={item.image}
-              showBag
             />
           ))}
         </div>

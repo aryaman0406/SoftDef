@@ -9,8 +9,6 @@ export const heroData = {
   heading: "Earth's Exhale",
   subtext:
     "Bring nature into your home with healthy, easy-to-care plants picked for modern spaces.",
-  primaryBtn: "Buy Now",
-  liveDemoText: "Watch Video",
   bgImage: "/images/hero-bg.jpg",
   floatingPlant: {
     label: "Indoor Plant",

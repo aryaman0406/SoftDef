@@ -1,17 +1,16 @@
 import Image from "next/image";
-import Button from "./Button";
 
 export default function HeroBanner({ data }) {
   return (
-    <section id="hero" className="relative overflow-hidden pt-28 pb-18 lg:pt-32 lg:pb-24">
+    <section id="hero" className="relative overflow-hidden pt-28 pb-20 lg:pt-32 lg:pb-28">
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(140,241,90,0.1),transparent_30%),radial-gradient(circle_at_85%_20%,rgba(255,255,255,0.08),transparent_20%)]" />
         <div className="absolute -right-48 top-12 h-[32rem] w-[32rem] rounded-full bg-green-accent/10 blur-3xl" />
       </div>
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
-        <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="space-y-8">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.02fr_0.98fr]">
+          <div className="space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.32em] text-white/65 backdrop-blur">
               <span className="h-2 w-2 rounded-full bg-green-accent shadow-[0_0_0_6px_rgba(140,241,90,0.16)]" />
               Indoor and outdoor selection
@@ -24,22 +23,6 @@ export default function HeroBanner({ data }) {
               <p className="mt-6 max-w-lg text-base leading-8 text-white/70">
                 {data.subtext}
               </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-4">
-              <Button variant="solid">{data.primaryBtn}</Button>
-              <button
-                type="button"
-                aria-label="Play brand video"
-                className="inline-flex items-center gap-3 text-sm text-white/72 transition-colors hover:text-white"
-              >
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/18 bg-white/5 transition-colors hover:bg-white/10">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="white">
-                    <polygon points="5 3 19 12 5 21 5 3" />
-                  </svg>
-                </span>
-                <span className="text-sm">{data.liveDemoText}</span>
-              </button>
             </div>
 
             <div className="grid gap-3 sm:grid-cols-3">
@@ -61,7 +44,7 @@ export default function HeroBanner({ data }) {
           <div className="relative">
             <div className="absolute -left-6 top-10 h-44 w-44 rounded-full bg-green-accent/12 blur-3xl" />
 
-            <div className="relative mx-auto max-w-[31rem] rounded-[2.25rem] border border-white/10 bg-white/5 p-3 shadow-[0_30px_100px_rgba(0,0,0,0.35)] backdrop-blur">
+            <div className="relative mx-auto max-w-[31rem] rounded-[2.25rem] border border-white/10 bg-white/5 p-3 shadow-[0_30px_100px_rgba(0,0,0,0.35)] backdrop-blur lg:translate-y-2">
               <div className="relative aspect-[4/5] overflow-hidden rounded-[1.75rem]">
                 <Image
                   src={data.bgImage}

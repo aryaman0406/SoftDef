@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Button from "./Button";
 
 export default function TrendingSection({ plants = [] }) {
   return (
@@ -38,19 +37,8 @@ export default function TrendingSection({ plants = [] }) {
                     Limited stock
                   </span>
                 </div>
-                <div className="flex items-center gap-4">
-                  <Button variant="outline">Explore</Button>
-                  <button
-                    type="button"
-                    aria-label={`Add ${item.name} to cart`}
-                    className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/7 text-white/78 transition-all hover:border-green-accent/40 hover:bg-green-accent hover:text-forest-950"
-                  >
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-                      <path d="M3 6h18" />
-                      <path d="M16 10a4 4 0 0 1-8 0" />
-                    </svg>
-                  </button>
+                <div className="pt-1 text-xs uppercase tracking-[0.28em] text-white/45">
+                  Handpicked for modern spaces
                 </div>
               </div>
             </div>

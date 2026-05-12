@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Button from "./Button";
 
 export default function O2Section({ data }) {
   return (
@@ -34,17 +33,8 @@ export default function O2Section({ data }) {
                 Best seller
               </span>
             </div>
-            <div className="flex items-center gap-4">
-              <Button variant="outline">Buy Now</Button>
-              <button
-                type="button"
-                aria-label="Save featured O2 plant"
-                className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/7 text-white/78 transition-all hover:border-green-accent/40 hover:bg-green-accent hover:text-forest-950"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
-                </svg>
-              </button>
+            <div className="pt-1 text-xs uppercase tracking-[0.28em] text-white/45">
+              Featured naturally purifying plant
             </div>
           </div>
         </div>
