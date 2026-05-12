@@ -12,7 +12,7 @@ export default function O2Section({ data }) {
         </div>
 
         <div className="surface-card grid grid-cols-1 items-center gap-10 rounded-[2rem] p-6 sm:p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-10">
-          <div className="relative mx-auto aspect-square max-w-md overflow-hidden rounded-[1.75rem] lg:mx-0">
+          <div className="relative mx-auto aspect-square w-full max-w-md overflow-hidden rounded-[1.75rem] lg:mx-0">
             <Image
               src={data.image}
               alt="O2 plant"

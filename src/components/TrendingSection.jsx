@@ -18,7 +18,7 @@ export default function TrendingSection({ plants = [] }) {
                 idx % 2 === 0 ? "lg:grid-cols-[0.92fr_1.08fr]" : "lg:grid-cols-[1.08fr_0.92fr]"
               }`}
             >
-              <div className={`relative aspect-square max-w-md overflow-hidden rounded-[1.5rem] ${idx % 2 !== 0 ? "lg:order-2 lg:justify-self-end" : ""}`}>
+              <div className={`relative aspect-square w-full max-w-md overflow-hidden rounded-[1.5rem] ${idx % 2 !== 0 ? "lg:order-2 lg:justify-self-end" : ""}`}>
                 <Image
                   src={item.image}
                   alt={item.name}

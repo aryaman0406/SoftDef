@@ -15,7 +15,7 @@ export default function Footer({ links = [] }) {
   return (
     <footer id="footer" className="mt-10 border-t border-white/8 bg-forest-950/70 backdrop-blur-sm">
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <div className="mb-4 flex items-center gap-2">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8CF15A" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -64,21 +64,6 @@ export default function Footer({ links = [] }) {
             </form>
           </div>
 
-          <div>
-            <h4 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white/72">Follow Us</h4>
-            <div className="flex gap-3">
-              {["Instagram", "Twitter", "Facebook"].map((name) => (
-                <a
-                  key={name}
-                  href="#"
-                  aria-label={name}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-[10px] text-white/50 transition-all hover:border-green-accent/40 hover:bg-green-accent hover:text-forest-950"
-                >
-                  <span className="text-[10px]">{name[0]}</span>
-                </a>
-              ))}
-            </div>
-          </div>
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/8 pt-6 sm:flex-row">

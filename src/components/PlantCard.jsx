@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function PlantCard({ name, desc, price, image, showBag = false }) {
   return (
     <article className="group overflow-hidden rounded-[1.5rem] border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-white/18 hover:bg-white/7 hover:shadow-[0_20px_60px_rgba(0,0,0,0.22)]">
-      <div className="relative aspect-square overflow-hidden bg-forest-900/50">
+      <div className="relative aspect-square w-full overflow-hidden bg-forest-900/50">
         <Image
           src={image}
           alt={name}
