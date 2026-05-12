@@ -1,4 +1,4 @@
-# Frontend Developer Internship Test Submission
+
 
 This project is a Next.js + Tailwind CSS implementation of the provided product listing page design.
 
