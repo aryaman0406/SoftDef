@@ -49,6 +49,3 @@ npm run start
 - src/data: data used by sections and cards
 - public/images: static image assets
 
-## Submission Links
-- GitHub Repository: add your repository link here
-- Live Deployment: add your Vercel or Render link here
